@@ -25,7 +25,7 @@ My goal for this github and my own cotent pages is to provide a source for those
 
   
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TwisleOfficial/TwisleOfficial/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TwisleOfficial/TwisleOfficial/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/TwisleOfficial/TwisleOfficial/output/github-snake.svg" />
 </picture>
